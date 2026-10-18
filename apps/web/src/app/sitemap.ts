@@ -6,7 +6,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       lastModified: new Date(),
       priority: 1,
-      url: new URL('/', process.env.NEXT_PUBLIC_WEBSITE_URL).href
+      url: new URL('/', process.env.NEXT_PUBLIC_WEBSITE_ORIGIN).href
     }
   ]
 }

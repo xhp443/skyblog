@@ -12,8 +12,6 @@ import NextTopLoader from 'nextjs-toploader'
 import { prefetchDNS } from 'react-dom'
 import { SWRConfig } from 'swr'
 
-import { Report } from '@/components/report'
-import { ShowByEnv } from '@/components/show/show-by-env'
 import { Offline } from '@/components/static/offline'
 
 export const metadata: Metadata = {
@@ -21,9 +19,9 @@ export const metadata: Metadata = {
   description: process.env.NEXT_PUBLIC_DESCRIPTION,
   generator: 'Next.js',
   keywords: ['blog', 'flysky', 'flysky12138', process.env.NEXT_PUBLIC_TITLE],
-  metadataBase: process.env.NEXT_PUBLIC_WEBSITE_URL,
+  metadataBase: process.env.NEXT_PUBLIC_WEBSITE_ORIGIN,
   alternates: {
-    canonical: process.env.NEXT_PUBLIC_WEBSITE_URL
+    canonical: process.env.NEXT_PUBLIC_WEBSITE_ORIGIN
   },
   appleWebApp: {
     capable: true,
@@ -35,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: process.env.NEXT_PUBLIC_TITLE,
     type: 'website',
-    url: process.env.NEXT_PUBLIC_WEBSITE_URL
+    url: process.env.NEXT_PUBLIC_WEBSITE_ORIGIN
   },
   title: {
     default: process.env.NEXT_PUBLIC_TITLE,
@@ -69,9 +67,6 @@ export default function Layout({ children }: React.PropsWithChildren) {
 
           <SWRConfig>
             <TooltipProvider>{children}</TooltipProvider>
-            <ShowByEnv env="production">
-              <Report />
-            </ShowByEnv>
           </SWRConfig>
 
           <NextTopLoader showForHashAnchor={false} showSpinner={false} />

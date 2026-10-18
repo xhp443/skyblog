@@ -6,7 +6,7 @@ import { XIcon } from 'lucide-react'
 import React from 'react'
 
 import { Button } from '../components/button'
-import { DialogDescription as _DialogDescription, DialogClose, DialogOverlay, DialogPortal } from '../components/dialog'
+import { DialogHeader as _DialogHeader, DialogClose, DialogOverlay, DialogPortal } from '../components/dialog'
 import { cn } from '../lib/utils'
 
 export * from '../components/dialog'
@@ -74,6 +74,6 @@ export function DialogContent({
   )
 }
 
-export function DialogDescription({ className, ...props }: React.ComponentProps<typeof _DialogDescription>) {
-  return <_DialogDescription className={cn('pe-12', className)} {...props} />
+export function DialogHeader({ className, ...props }: React.ComponentProps<typeof _DialogHeader>) {
+  return <_DialogHeader className={cn('me-12', className)} {...props} />
 }

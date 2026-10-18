@@ -81,7 +81,7 @@ declare namespace NodeJS {
      * @example
      * "http://localhost:3000"
      */
-    readonly NEXT_PUBLIC_WEBSITE_URL: StartsWith<Protocol>
+    readonly NEXT_PUBLIC_WEBSITE_ORIGIN: StartsWith<Protocol>
     /**
      * cloudflare r2 api id
      *

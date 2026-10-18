@@ -17,7 +17,7 @@ export default async function OpengraphImage() {
       logo={src}
       name={process.env.NEXT_PUBLIC_TITLE}
       title={process.env.NEXT_PUBLIC_DESCRIPTION}
-      url={process.env.NEXT_PUBLIC_WEBSITE_URL.replace(/https?:\/\//, '')}
+      url={process.env.NEXT_PUBLIC_WEBSITE_ORIGIN.replace(/https?:\/\//, '')}
     />,
     {
       ...size

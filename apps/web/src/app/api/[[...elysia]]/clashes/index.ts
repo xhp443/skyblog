@@ -17,7 +17,7 @@ export const clashes = new Elysia({ prefix: '/clashes' }).get(
     }
 
     if (!request.headers.get('user-agent')?.toLowerCase().includes('clash')) {
-      return redirect(`${process.env.NEXT_PUBLIC_WEBSITE_URL}/ban/clash`)
+      return redirect(`${process.env.NEXT_PUBLIC_WEBSITE_ORIGIN}/ban/clash`)
     }
 
     const res = await Service.detail(params.id, getUserVisitInfo(request))

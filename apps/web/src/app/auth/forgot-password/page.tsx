@@ -32,7 +32,7 @@ export default function Page() {
     try {
       const { data, error } = await authClient.requestPasswordReset({
         ...values,
-        redirectTo: `${process.env.NEXT_PUBLIC_WEBSITE_URL}/auth/reset-password`
+        redirectTo: `${process.env.NEXT_PUBLIC_WEBSITE_ORIGIN}/auth/reset-password`
       })
       if (error) {
         throw new Error(error.message)

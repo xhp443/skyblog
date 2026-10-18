@@ -12,7 +12,7 @@ import { transform } from 'sucrase'
 import { ECHARTS_TEMPLATE, onInit } from './utils'
 
 // predev 时创建软连接，prebuild 时复制
-const cdnUrl = new URL('/chart-preview/index.iife.js', process.env.NEXT_PUBLIC_WEBSITE_URL).href
+const cdnUrl = new URL('/chart-preview/index.iife.js', process.env.NEXT_PUBLIC_WEBSITE_ORIGIN).href
 
 export default function Page() {
   React.use(browser())

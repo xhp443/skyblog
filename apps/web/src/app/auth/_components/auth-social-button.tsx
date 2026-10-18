@@ -18,7 +18,7 @@ export function AuthSocialButton() {
       if (fieldset) {
         fieldset.inert = true
       }
-      const { error } = await authClient.signIn.social({ callbackURL: process.env.NEXT_PUBLIC_WEBSITE_URL, provider })
+      const { error } = await authClient.signIn.social({ callbackURL: process.env.NEXT_PUBLIC_WEBSITE_ORIGIN, provider })
       if (error) {
         throw new Error(error.message)
       }

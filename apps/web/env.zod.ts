@@ -14,7 +14,7 @@ const envSchema = z.object({
   NEXT_PUBLIC_PAGE_POSTCARD_COUNT: z.coerce.number().min(1).max(20),
   NEXT_PUBLIC_R2_URL: z.httpUrl().refine(it => !it.endsWith('/')),
   NEXT_PUBLIC_TITLE: z.string(),
-  NEXT_PUBLIC_WEBSITE_URL: z.url().refine(it => !it.endsWith('/')),
+  NEXT_PUBLIC_WEBSITE_ORIGIN: z.url().refine(it => !it.endsWith('/')),
   R2_ACCESS_KEY_ID: z.string().length(32),
   R2_BUCKET_NAME: z.string(),
   R2_S3_API: z.httpUrl().endsWith('.r2.cloudflarestorage.com'),
